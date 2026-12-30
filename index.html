@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio | Desarrollo web</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#inicio" class="marca" data-nombre></a>
+  <nav>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#contacto">Contacto</a>
+    <button id="tema" type="button">Cambiar tema</button>
+  </nav>
+</header>
+<main>
+  <section id="inicio">
+    <h1>Hola, soy <span data-nombre></span>. Construyo páginas y aplicaciones web.</h1>
+    <p>Trabajo en tiendas en línea, sistemas de inventario y apps de reservas.</p>
+    <a class="boton" href="#proyectos">Ver mis proyectos</a>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="filtros" role="group" aria-label="Filtrar por tecnología">
+      <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-filtro="PHP" aria-pressed="false">PHP</button>
+      <button type="button" data-filtro="Laravel" aria-pressed="false">Laravel</button>
+      <button type="button" data-filtro="Flutter" aria-pressed="false">Flutter</button>
+    </div>
+    <div id="lista"></div>
+  </section>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Soy desarrollador web en formación. He estudiado calidad del software en el SENA y aprendo creando proyectos reales.</p>
+    <ul class="habilidades">
+      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>MySQL</li><li>Flutter</li><li>Git y GitHub</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes un proyecto o una oportunidad? Escríbeme.</p>
+    <a class="boton" id="correo">Enviar correo</a>
+    <a class="boton secundario" id="github" target="_blank" rel="noopener">Ver mi GitHub</a>
+  </section>
+</main>
+<footer>© <span id="anio"></span> <span data-nombre></span></footer>
+<script src="script.js"></script>
+</body>
+</html>
