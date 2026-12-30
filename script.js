@@ -1,11 +1,11 @@
 // ===== EDITA AQUÍ TUS DATOS =====
 const datos = {
   nombre: "Juan Sebastián Moya Tovar",
-  correo: "tucorreo@ejemplo.com",
+  correo: "juansebastianmoyatovar733@gmail.com",
   github: "https://github.com/juansebastianmoyatovar733-cmd",
 };
 
-// "repo": pega el enlace de cada repositorio (vacío = no se muestra)
+// "repo": repo: "https://github.com/juansebastianmoyatovar733-cmd/NOMBRE-DEL-REPO",
 const proyectos = [
   { titulo: "NexaStock", sigla: "N", color: "#3b3fb6", tec: ["Laravel", "PHP"], repo: "",
     texto: "Sistema de inventarios con buscador de productos, resumen de ventas y reportes." },
