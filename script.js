@@ -7,7 +7,7 @@ const datos = {
 
 // "repo": repo: "https://github.com/juansebastianmoyatovar733-cmd/NOMBRE-DEL-REPO",
 const proyectos = [
-  { titulo: "NexaStock", sigla: "N", color: "#3b3fb6", tec: ["Laravel", "PHP"], repo: "https://github.com/juansebastianmoyatovar733-cmd/nexastock",
+  { titulo: "NexaStock", sigla: "N", color: "#3b3fb6", tec: ["Laravel", "PHP"], repo: "https://github.com/juansebastianmoyatovar733-cmd/nexastock-public",
     texto: "Sistema de inventarios con buscador de productos, resumen de ventas y reportes." },
   { titulo: "Tienda en línea", sigla: "TV", color: "#0b6e69", tec: ["PHP", "MySQL"], repo: "https://github.com/juansebastianmoyatovar733-cmd/tienda-publica",
     texto: "Catálogo con carrito de compras y panel para agregar, modificar y eliminar productos." },
