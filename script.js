@@ -9,7 +9,7 @@ const datos = {
 const proyectos = [
   { titulo: "NexaStock", sigla: "N", color: "#3b3fb6", tec: ["Laravel", "PHP"], repo: "",
     texto: "Sistema de inventarios con buscador de productos, resumen de ventas y reportes." },
-  { titulo: "Tienda en línea", sigla: "TV", color: "#0b6e69", tec: ["PHP", "MySQL"], repo: "https://github.com/juansebastianmoyatovar733-cmd/tienda-php",
+  { titulo: "Tienda en línea", sigla: "TV", color: "#0b6e69", tec: ["PHP", "MySQL"], repo: "https://github.com/juansebastianmoyatovar733-cmd/tienda-publica",
     texto: "Catálogo con carrito de compras y panel para agregar, modificar y eliminar productos." },
   { titulo: "Belleza Valiente", sigla: "BV", color: "#a3285f", tec: ["Flutter", "Laravel", "MySQL"], repo: "",
     texto: "Proyecto en equipo: aplicación de servicios de belleza con perfiles, reservas y notificaciones." },
